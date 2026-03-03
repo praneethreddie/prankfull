@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FlashLink</string>
+    <string name="select_role_title">Select Your Role</string>
+    <string name="role_host_desc">Host: Can send text, images, and live audio. One-way broadcast.</string>
+    <string name="role_receiver_desc">Receiver: Can only view and listen. Passive mode.</string>
+    <string name="btn_host">I am the Host</string>
+    <string name="btn_receiver">I am the Receiver</string>
+    <string name="role_warning">Warning: Your role will be permanently locked after selection.</string>
+    <string name="room_id_hint">Enter 6-character Room ID</string>
+    <string name="btn_join">Join Room</string>
+    <string name="btn_create">Create Room</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="live_audio_indicator">LIVE AUDIO</string>
+</resources>
